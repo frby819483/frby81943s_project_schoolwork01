@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430">
+  <defs>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="coloredBlur"/><feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="wire" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="1200" height="430" rx="28" fill="#07111f"/>
+  <g stroke="url(#wire)" stroke-width="5" fill="none" filter="url(#glow)">
+    <path d="M205 215 H390"/><path d="M530 215 H705"/><path d="M845 215 H1000"/>
+  </g>
+  <g fill="#0f172a" stroke="#67e8f9" stroke-width="3">
+    <rect x="70" y="145" width="160" height="140" rx="24"/><rect x="370" y="145" width="180" height="140" rx="24"/>
+    <rect x="680" y="145" width="180" height="140" rx="24"/><rect x="970" y="145" width="160" height="140" rx="24"/>
+  </g>
+  <g fill="#e2e8f0" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="150" y="207" font-size="34" font-weight="700">CP</text><text x="150" y="245" font-size="20">콘텐츠 제공</text>
+    <text x="460" y="200" font-size="34" font-weight="700">CDN</text><text x="460" y="238" font-size="20">캐시·전송망</text>
+    <text x="770" y="200" font-size="34" font-weight="700">ISP</text><text x="770" y="238" font-size="20">국내 접속망</text>
+    <text x="1050" y="207" font-size="34" font-weight="700">USER</text><text x="1050" y="245" font-size="20">영상 시청</text>
+  </g>
+  <g fill="#93c5fd" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+    <text x="300" y="190">데이터 전송</text><text x="615" y="190">망 연결</text><text x="915" y="190">접속 품질</text>
+  </g>
+</svg>
